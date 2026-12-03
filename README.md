@@ -1,8 +1,8 @@
 # Romain Deperne
 
-**Offensive security researcher · OSCP, OSWA**
+**Vulnerability researcher · OSCP, OSWA**
 
-I investigate vulnerabilities in open-source software, with a focus on web applications, data infrastructure, and AI integrations. I work with maintainers to disclose findings and publish technical write-ups and proofs of concept.
+More curious than competent.
 
 ## Selected research
 
