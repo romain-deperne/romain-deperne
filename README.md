@@ -14,7 +14,7 @@ I investigate vulnerabilities in open-source software, with a focus on web appli
 
 ## Publications
 
-Co-authored with Nicolas Vieux for *MISC*.
+Articles published in *MISC*.
 
 - **No. 146** · [Windows Defender vulnerabilities and detection strategies](https://connect.ed-diamond.com/misc/misc-146/bluehammer-redsun-et-undefend-la-trilogie-zero-day-qui-transforme-windows-defender-en-vecteur-d-elevation)
 - **No. 144** · [React2Shell analysis, detection, and mitigation](https://connect.ed-diamond.com/misc/misc-144/react2shell-cve-2025-55182-autopsie-d-une-rce-zero-click-et-strategies-de-detection-et-de-mitigation)
@@ -24,6 +24,5 @@ Co-authored with Nicolas Vieux for *MISC*.
 
 - Represented France in cybersecurity at [WorldSkills Lyon 2024](https://www.worldskills-france.org/la-competition/equipe-de-france/equipe-de-france-des-metiers-lyon-2024-47-edition/).
 - Won silver in cybersecurity at the [2023 French national WorldSkills competition](https://www.worldskills-france.org/actualites/podium-de-la-47eme-edition-de-la-competition-nationale-des-metiers/).
-- Cyber reserve officer with the French Gendarmerie.
 
 [LinkedIn](https://fr.linkedin.com/in/romain-deperne%F0%9F%9B%A1%EF%B8%8F-580920221) · [Email](mailto:romaindep@protonmail.com)
