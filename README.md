@@ -6,9 +6,9 @@ I investigate vulnerabilities in open-source software, with a focus on web appli
 
 ## Selected research
 
-- **KubeAI** — Command injection in Kubernetes model serving. [Maintainer advisory](https://github.com/kubeai-project/kubeai/security/advisories/GHSA-324q-cwx9-7crr)
-- **Dagster** — SQL injection in database integrations for data orchestration. [Maintainer advisory](https://github.com/dagster-io/dagster/security/advisories/GHSA-mjw2-v2hm-wj34)
-- **MCP Atlassian** — Arbitrary file read in a Confluence integration. [Maintainer advisory](https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-p6hp-93wp-fh6p)
+- **KubeAI** · Command injection in Kubernetes model serving. [Maintainer advisory](https://github.com/kubeai-project/kubeai/security/advisories/GHSA-324q-cwx9-7crr)
+- **Dagster** · SQL injection in database integrations for data orchestration. [Maintainer advisory](https://github.com/dagster-io/dagster/security/advisories/GHSA-mjw2-v2hm-wj34)
+- **MCP Atlassian** · Arbitrary file read in a Confluence integration. [Maintainer advisory](https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-p6hp-93wp-fh6p)
 
 [Browse public write-ups and PoCs](https://github.com/romain-deperne?tab=repositories)
 
